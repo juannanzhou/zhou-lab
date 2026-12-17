@@ -18,7 +18,7 @@ The same files work at a repository subpath or at a domain root. The package lea
 
 ## Figure sources
 
-1. The fitness landscape is an original schematic. The highlighted path illustrates a succession of mutations.
+1. The opening adaptive landscape is a vector redraw of Figure 2 on p. 358 of Sewall Wright’s *The Roles of Mutation, Inbreeding, Crossbreeding and Selection in Evolution*, Proceedings of the Sixth International Congress of Genetics (1932), 356–366. See the [original drawing reproduced in Quanta Magazine](https://www.quantamagazine.org/evolution-landscapes-predict-whats-next-for-covid-virus-20220111/). Plus signs mark peaks and minus signs mark valleys.
 2. GB1 fitness values come from [Wu et al., 2016](https://doi.org/10.7554/eLife.16965), supplementary file 1. The two lines connect VDGV to VDAV and VDGA to VDAA. The labels refer to positions 39, 40, 41, and 54.
 3. The SMN1 matrix summarizes [Wong et al., 2018](https://doi.org/10.1016/j.molcel.2018.07.033) using the [data distributed with vcregression](https://github.com/davidmccandlish/vcregression). It averages the finite SMN1 percent-spliced-in measurements for GU donor sites, grouped by the bases at −1 and +5. The 15,711 observations contribute equally within each cell. Values are rounded to one decimal place.
 
