@@ -37,33 +37,21 @@ dialog.onclick = event => {
 };
 
 const papers = Array.from(document.querySelectorAll('.paper'));
-const filters = document.querySelectorAll('.filters button');
 const more = select('.more');
-let expanded = false;
-let category = 'all';
 const limit = 5;
+let expanded = false;
 function updatePapers() {
-  let count = 0;
-  papers.forEach(paper => {
-    const matches = category === 'all' || paper.dataset.category === category;
-    if (matches) count++;
-    paper.hidden = !matches || (!expanded && count > limit);
+  papers.forEach((paper, index) => {
+    paper.hidden = !expanded && index >= limit;
   });
-  more.hidden = count <= limit;
-  more.textContent = expanded ? 'Show fewer publications' : 'Show ' + (count - limit) + ' more publications';
+  more.hidden = papers.length <= limit;
+  more.textContent = expanded ? 'Show fewer publications' : 'Show ' + (papers.length - limit) + ' more publications';
   more.setAttribute('aria-expanded', String(expanded));
 }
-select('.filters').hidden = false;
-filters.forEach(filter => filter.onclick = () => {
-  filters.forEach(item => item.setAttribute('aria-pressed', String(item === filter)));
-  category = filter.dataset.category;
-  expanded = false;
-  updatePapers();
-});
 more.onclick = () => {
   expanded = !expanded;
   updatePapers();
-  if (expanded) papers.filter(paper => !paper.hidden)[limit].focus({preventScroll:true});
+  if (expanded) papers[limit].focus({preventScroll:true});
   else select('#publications').scrollIntoView();
 };
 updatePapers();

@@ -13,8 +13,8 @@ The same files work at a repository subpath or at a domain root. The package lea
 ## Updating the site
 
 - Edit the text directly in `index.html`. The team list uses a name and role per row in `.roster`. Update the year on the group photo when replacing it.
-- Add a publication by copying one `.paper` link. Set its DOI, year, title, author line, and venue. Choose `data-category="journal"` or `data-category="preprint"`. The first five matching entries appear initially. The filters and counts update automatically.
-- Research software links point to the respective project repositories. Edit `styles.css` for layout and colors, and `site.js` for the menu, figures, and filters.
+- Add a publication by copying one `.paper` link. Set its DOI, year, title, author line, and venue. The first five entries appear initially. The “Show more” button counts the remaining papers automatically.
+- Research software links point to the respective project repositories. Edit `styles.css` for layout and colors, and `site.js` for the menu, figures, and publication list.
 
 ## Figure sources
 
