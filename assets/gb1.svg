@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 756 504" fill="#112d55" font-family="Arial, sans-serif" font-size="20">
+ <text x="375" y="48" text-anchor="middle" font-size="27" font-weight="bold">One mutation, two genetic backgrounds</text>
+ <g stroke="#c4d4e8" stroke-width="1.5" stroke-dasharray="5 6">
+  <path d="M111 395H659 M111 325H659 M111 255H659 M111 185H659 M111 115H659"/>
+ </g>
+ <g text-anchor="end" fill="#49617b"><text x="93" y="402">0</text><text x="93" y="332">1</text><text x="93" y="262">2</text><text x="93" y="192">3</text><text x="93" y="122">4</text></g>
+ <text transform="translate(50 245) rotate(-90)" text-anchor="middle">Relative fitness</text>
+ <g fill="#174ccb" stroke="#174ccb" stroke-width="4">
+  <path d="M221 325 544 386.56"/><circle cx="221" cy="325" r="8"/><circle cx="544" cy="386.56" r="8"/>
+ </g>
+ <g fill="#fa6528" stroke="#fa6528" stroke-width="4">
+  <path d="M221 298.9 544 103.94"/><circle cx="221" cy="298.9" r="8"/><circle cx="544" cy="103.94" r="8"/>
+ </g>
+ <g font-family="monospace" font-size="24" font-weight="bold">
+  <text x="204" y="305" text-anchor="end">VDGA</text><text x="204" y="344" text-anchor="end">VDGV</text>
+  <text x="562" y="111">VDAA</text><text x="562" y="394">VDAV</text>
+ </g>
+ <g text-anchor="middle"><text x="221" y="441">Glycine at site 41</text><text x="544" y="441">Alanine at site 41</text></g>
+ <text x="382" y="486" text-anchor="middle" font-size="18" fill="#49617b">GB1 variants  ·  Wu et al., eLife (2016)</text>
+</svg>
