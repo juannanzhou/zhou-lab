@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhou Lab · Evolutionary Genetics at the University of Florida</title>
+  <meta name="description" content="The Zhou Lab at the University of Florida combines genetics, machine learning, and experiments to study how mutations shape protein function, complex traits, and evolution.">
+  <meta name="theme-color" content="#f7faff">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/mark.svg" width="46" height="43" alt="">Zhou Lab</a>
+      <a class="affiliation" href="https://biology.ufl.edu/">University of Florida<span>Department of Biology</span></a>
+      <button id="toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu" hidden><span class="menu-label">Menu</span><span class="hamburger"></span></button>
+      <nav id="nav" aria-label="Main">
+        <a href="#research">Research</a>
+        <a href="#people">People</a>
+        <a href="#publications">Publications</a>
+        <a href="#software">Software</a>
+        <a class="contact-link" href="#contact">Contact <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div class="hero-text">
+          <p class="kicker">Evolutionary genetics</p>
+          <h1>From genotype<br>to <em>phenotype.</em></h1>
+          <p class="lead">We combine machine learning, mathematical models, and high-throughput experiments to understand how mutations shape traits and evolution.</p>
+          <div class="actions">
+            <a class="primary" href="#research">Explore research <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="textlink" href="#people">Meet the lab <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="gallery" role="region" aria-label="Research figures" aria-roledescription="carousel">
+          <div id="figures" aria-live="polite">
+            <figure>
+              <img width="756" height="504" fetchpriority="high" src="assets/landscape.webp" alt="An orange path crosses the peaks and valleys of a blue fitness landscape.">
+              <figcaption><span>Fig. 01</span> A fitness landscape</figcaption>
+              <p hidden>Each point represents a genotype. Height represents fitness, and the orange line traces one possible sequence of mutations. The path crosses a valley before reaching a higher peak. This illustration is conceptual.</p>
+            </figure>
+            <figure hidden>
+              <img width="756" height="504" src="assets/gb1.svg" alt="Changing glycine to alanine at site 41 lowers relative fitness from 1.00 to 0.12 in VDGV, but raises it from 1.37 to 4.16 in VDGA.">
+              <figcaption><span>Fig. 02</span> Epistasis in GB1</figcaption>
+              <p hidden>In the protein GB1, changing glycine to alanine at site 41 lowers fitness when site 54 is valine and raises it when site 54 is alanine. This reversal is called sign epistasis. The four letters identify amino acids at sites 39, 40, 41, and 54. Fitness is relative to VDGV. Data from <a href="https://doi.org/10.7554/eLife.16965">Wu et al. (2016)</a>.</p>
+            </figure>
+            <figure hidden>
+              <img width="756" height="504" src="assets/smn1.svg" alt="Mean exon inclusion is highest at 57.1% when G occurs at both −1 and +5. Other pairs range from 1.9% to 17.9%.">
+              <figcaption><span>Fig. 03</span> Splicing in SMN1</figcaption>
+              <p hidden>Which bases help a cell recognize a splice site? In this SMN1 assay, exon inclusion was highest on average with a G at both −1 and +5. Each cell gives the mean percent spliced in across GU splice sites with that pair of bases. We used 15,711 available measurements from <a href="https://doi.org/10.1016/j.molcel.2018.07.033">Wong et al. (2018)</a>.</p>
+            </figure>
+          </div>
+          <div class="controls" hidden>
+            <button aria-label="About this figure" id="explain" aria-haspopup="dialog">i</button>
+            <button aria-label="Previous figure" id="prev"><svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button aria-label="Next figure" id="next"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+          <dialog aria-labelledby="fig-title">
+            <button aria-label="Close" id="close">×</button>
+            <h2 id="fig-title"></h2>
+            <div id="enlarged"></div>
+          </dialog>
+        </div>
+      </div>
+    </div>
+    <section id="research" class="wrap">
+      <h2>Our research</h2>
+      <div class="topics">
+        <article>
+          <img src="assets/epistasis.svg" width="100" height="76" alt="">
+          <h3>Genetic interactions</h3>
+          <p>Why can the same mutation help one organism and harm another? We study how combinations of genetic variants shape protein function and complex traits. This dependence on genetic background is called epistasis.</p>
+          <a class="textlink" href="https://doi.org/10.1073/pnas.2204233119">Read the PNAS paper <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </article>
+        <article>
+          <img src="assets/network.svg" width="100" height="76" alt="">
+          <h3>Machine learning</h3>
+          <p>What can a bacterium’s full set of proteins tell us about how it lives? We build models like BacPT to predict enzyme functions and how bacteria interact with other organisms.</p>
+          <a class="textlink" href="https://doi.org/10.64898/2026.03.07.710335">Read the BacPT preprint <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </article>
+        <article>
+          <img src="assets/yeast.svg" width="100" height="76" alt="">
+          <h3>Experimental genetics</h3>
+          <p>How do changes in a protein’s sequence affect its function? We use yeast growth as a readout of enzyme activity, linking molecular changes to the fitness of a living cell.</p>
+          <a class="textlink" href="https://doi.org/10.1111/1751-7915.14525">Read the yeast review <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </article>
+      </div>
+    </section>
+    <section id="people">
+      <div class="wrap">
+        <h2>People</h2>
+        <div class="people-layout">
+          <div>
+            <figure class="group-photo"><img class="group" src="assets/group.webp" width="1650" height="803" loading="lazy" alt="The Zhou Lab group outdoors at the University of Florida"><figcaption>Gainesville, 2025</figcaption></figure>
+            <div class="pi">
+              <img src="assets/zhou.webp" alt="Juannan Zhou" width="90" height="90" loading="lazy">
+              <div><h3>Juannan Zhou</h3>
+                <p>Principal investigator · Assistant Professor of Biology</p>
+                <a class="textlink" href="https://biology.ufl.edu/juannan-zhou/">UF faculty profile <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+              </div>
+            </div>
+          </div>
+          <dl class="roster">
+            <div><dt>Riku Nagai</dt><dd>Postdoctoral researcher</dd></div>
+            <div><dt>Lucas Pereira</dt><dd>PhD student</dd></div>
+            <div><dt>Fahimeh Rahimi</dt><dd>Graduate student</dd></div>
+            <div><dt>Arindam Sarkar</dt><dd>PhD student</dd></div>
+            <div><dt>Palash Sethi</dt><dd>PhD student</dd></div>
+            <div><dt>Elyse Winne</dt><dd>Graduate student</dd></div>
+            <div><dt>Han Yu</dt><dd>Graduate student</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section id="publications" class="wrap">
+      <div class="heading">
+        <h2>Selected publications</h2>
+        <a class="textlink" href="https://scholar.google.com/citations?user=wZvc2_gAAAAJ&amp;hl=en">Google Scholar <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <div class="filters" hidden role="group" aria-label="Filter publications">
+        <button data-category="all" aria-pressed="true">All</button>
+        <button data-category="journal" aria-pressed="false">Journal articles</button>
+        <button data-category="preprint" aria-pressed="false">Preprints</button>
+      </div>
+      <div class="papers">
+        <a class="paper" data-category="journal" href="https://doi.org/10.1093/molbev/msag023">
+          <time>2026</time>
+          <div><h3>Inference and visualization of complex genotype-phenotype maps</h3><p>Martí-Gómez, Zhou et al. · Molecular Biology and Evolution</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="preprint" href="https://doi.org/10.7554/eLife.108005.2">
+          <time>2026</time>
+          <div><h3>An interpretable neural network unveils higher-order epistasis in large protein sequence-function relationships</h3><p>Sethi &amp; Zhou · eLife · Reviewed preprint</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="preprint" href="https://doi.org/10.64898/2026.03.07.710335">
+          <time>2026</time>
+          <div><h3>Bacterial proteome foundation model enhances functional prediction from enzymes to ecological interactions</h3><p>Sethi, Pereira &amp; Zhou · bioRxiv · Preprint</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="journal" href="https://doi.org/10.1007/s00285-026-02398-y">
+          <time>2026</time>
+          <div><h3>On learning functions over biological sequence space: relating Gaussian process priors, regularization, and gauge fixing</h3><p>Petti et al. · Journal of Mathematical Biology</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="preprint" href="https://doi.org/10.64898/2026.04.04.715328">
+          <time>2026</time>
+          <div><h3>Genetic background shapes AI-predicted variant effects</h3><p>Schilder et al. · bioRxiv · Preprint</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="journal" href="https://doi.org/10.1093/genetics/iyag085">
+          <time>2026</time>
+          <div><h3>Evolution of the rate, molecular spectrum, and fitness effects of mutation under minimal selection in <i>Caenorhabditis elegans</i></h3><p>Saber et al. · Genetics</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="journal" href="https://doi.org/10.1016/j.ab.2026.116045">
+          <time>2026</time>
+          <div><h3>Mining bacterial (meta)genomes for enzymes active in aerobic, mesophilic conditions</h3><p>Campos-Silva et al. · Analytical Biochemistry</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="preprint" href="https://doi.org/10.7554/eLife.108964.1">
+          <time>2025</time>
+          <div><h3>Learning sequence-function relationships with scalable, interpretable Gaussian processes</h3><p>Zhou, Martí-Gómez, Petti &amp; McCandlish · eLife · Reviewed preprint</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="journal" href="https://doi.org/10.1371/journal.pcbi.1012818">
+          <time>2025</time>
+          <div><h3>Gauge fixing for sequence-function relationships</h3><p>Posfai, Zhou, McCandlish &amp; Kinney · PLOS Computational Biology</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="journal" href="https://doi.org/10.1111/1751-7915.14525">
+          <time>2024</time>
+          <div><h3>Strangers in a foreign land: ‘Yeastizing’ plant enzymes</h3><p>Van Gelder, Lindner, Hanson &amp; Zhou · Microbial Biotechnology</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="journal" href="https://doi.org/10.1073/pnas.2204233119">
+          <time>2022</time>
+          <div><h3>Higher-order epistasis and phenotypic prediction</h3><p>Zhou et al. · PNAS</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="paper" data-category="journal" href="https://doi.org/10.1038/s41467-020-15512-5">
+          <time>2020</time>
+          <div><h3>Minimum epistasis interpolation for sequence-function relationships</h3><p>Zhou &amp; McCandlish · Nature Communications</p></div>
+          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+      </div>
+      <button class="more" hidden>Show more publications</button>
+    </section>
+    <section id="software">
+      <div class="wrap">
+        <h2>Research software</h2>
+        <div class="tools">
+          <a href="https://github.com/cmarti/epik"><h3>EpiK <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3><p>Fit Gaussian process models to predict the function of new sequences and estimate uncertainty.</p></a>
+          <a href="https://github.com/juannanzhou/EpistaticTransformer"><h3>EpistaticTransformer <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3><p>Measure how interactions among three or more amino acid positions contribute to protein function.</p></a>
+          <a href="https://github.com/davidmccandlish/vcregression"><h3>vcregression <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3><p>Estimate variance components from incomplete fitness landscapes and predict unmeasured variants.</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="contact-row">
+        <div>
+          <h2>Get in touch</h2>
+          <p>Interested in joining the lab or collaborating on a project?<br>Tell us about your research interests.</p>
+          <a class="email" href="mailto:juannanzhou@ufl.edu">juannanzhou@ufl.edu <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <address><strong>Zhou Lab</strong><br><a href="https://biology.ufl.edu/">Department of Biology</a><br>University of Florida<br>Bartram Hall · Gainesville, Florida</address>
+      </div>
+      <div class="bottom"><span>© Zhou Lab <span class="funding">Research supported by NIH / NIGMS · R35GM154908</span></span><a class="textlink" href="#top">Back to top <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    </div>
+  </footer>
+</body>
+</html>
